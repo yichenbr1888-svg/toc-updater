@@ -1,0 +1,9 @@
+{
+	"id": "toc-updater",
+	"name": "TOC Updater",
+	"version": "0.1.0",
+	"minAppVersion": "1.5.0",
+	"description": "One-click incremental update of folder MOC index notes, preserving handwritten descriptions and grouping.",
+	"author": "Junyi",
+	"isDesktopOnly": false
+}
